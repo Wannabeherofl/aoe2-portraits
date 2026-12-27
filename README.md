@@ -24,3 +24,6 @@ DDS decoding is built into `index.html`; no server or build step is required. Re
 - DDS mipmaps: the top-level image is decoded.
 - BC7 and other DX10 compression formats are not yet supported; the app reports the compression format when it encounters one.
 - ZIP export uses JSZip from a CDN, so an internet connection is needed for the export step. Image loading and recoloring work offline once the page is loaded.
+
+
+Color-processing note: the browser version now follows the original Python implementation's median-based texture detection and correctly wraps negative HSV hue values. DDS decoding remains client-side.
